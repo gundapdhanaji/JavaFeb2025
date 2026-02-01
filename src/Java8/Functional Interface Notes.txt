@@ -1,0 +1,88 @@
+What is functional Interface in Java ?
+The interface which contains only one abstract method is called as Functional Interface
+
+SAM => Single Abstract Method
+
+1 interface AAA which contains 2 abstract methods
+
+let's add  1 more method in interface AAA
+
+100 classes which implements AAA
+
+I want to add new method in interface AAA but without having impact on 100 implementation classes
+
+
+1) default method
+2) static method
+
+Lambda Expression
+
+backward compatibility =>
+    existing features they should keep making as they were working before
+    you will few new features
+
+abstract class vs interface after java 8
+
+Functional interfaces provided by java ?
+1) Comparator  => compare()
+2) Comparable  => compareTo()
+3) Runnable    => run()
+4) consumer    => accept()
+5) Predicate   => test()
+6) Callable    => call()
+7) Function    => apply()
+8) Supplier    => get()
+9) BinaryOperator =
+
+Java 8 introduced several powerful features to the language, and one of the most significant among them is the concept of functional interfaces.
+Functional interfaces form the backbone of lambda expressions and method references, making them a crucial component of modern Java programming.
+
+Let’s delve deep into what functional interfaces are, their importance, and how they are used.
+
+What is a Functional Interface?
+A functional interface is an interface that contains exactly one abstract method. This single abstract method makes the interface suitable for use
+with lambda expressions and method references. Functional interfaces can have multiple default or static methods, but only one abstract method.
+
+The @FunctionalInterface annotation is used to explicitly declare an interface as a functional interface. While this annotation is not mandatory,
+it helps the compiler catch errors if the interface does not conform to the rules of a functional interface.
+
+Common Functional Interfaces in Java
+Java 8 introduced several pre-defined functional interfaces in the java.util.function package to support lambda expressions and method
+
+What is Lambda Expression
+A Java 8 lambda expression is a concise way to represent an anonymous function (a function without a name, return type, or access modifier).
+It provides an inline implementation for the single abstract method of a functional interface (an interface with exactly one abstract method).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
